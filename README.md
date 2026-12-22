@@ -3,7 +3,15 @@
 Fırat Üniversitesi Yazılım Mühendisliği 4. sınıf öğrencisiyim. İstanbul’da yaşıyorum.
 Python ve SQL ile veri kalitesi, uygulama testleri ve hata analizi üzerine çalışıyorum.
 
-## Proje
+## Projeler
+
+### [Stock Reservations API · FastAPI ve PostgreSQL](https://github.com/osman-alcicek/stock-reservations-api)
+
+Son beş ürün için aynı anda on istek gelirse ne olur? API, stok kontrolü ve
+düşümünü tek SQL komutunda gerçekleştirir. Entegrasyon testleri eşzamanlı
+rezervasyonları ve aynı siparişin iki kez iptal edilmesini kapsar.
+
+[API örneği](https://github.com/osman-alcicek/stock-reservations-api#try-one-order) · [Testler](https://github.com/osman-alcicek/stock-reservations-api/blob/main/test_api.py)
 
 ### [Stock Audit · Python ve SQLite](https://github.com/osman-alcicek/stock-audit)
 
