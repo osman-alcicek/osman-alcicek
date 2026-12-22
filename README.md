@@ -29,8 +29,3 @@ hesaplar ve hatalı kayıtları satır numarasıyla gösterir.
 **Araçlar** · Python, SQL, PostgreSQL, SQLite, Git  
 **İngilizce** · C1
 
-## Staj
-
-Şubat 2027 başından itibaren İstanbul’da üç ay boyunca haftada beş gün çalışabileceğim
-bir yazılım geliştirme veya test stajı arıyorum. Zorunlu 7+1 iş yeri eğitimi kapsamında
-SGK primlerimi üniversitem karşılayacak.
